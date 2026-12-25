@@ -4,6 +4,14 @@
 
 ![Mercedes-Benz W212 · Part 2](previewimage.png)
 
+## History
+
+When Mercedes-Benz unveiled the **S212** in August 2009, its designers had given the new E-Class estate a load compartment of 695 litres with the rear seats in use. Folding the backrests expanded that space to 1,950 litres. Release handles near the tailgate allowed the driver to fold the seats while standing at the back of the car.
+
+Self-levelling air suspension on the rear axle kept the estate at a consistent height as luggage or equipment came aboard. The wide opening and nearly flat floor suited professional users as well as families. Several of the vehicles in this collection carry German police liveries.
+
+The S212 also accommodated two very different approaches to performance. The E 300 BlueTEC Hybrid combined diesel and electric power, while the 2013 E 63 AMG S 4MATIC put a 585 PS V8 and permanent all-wheel drive into the same estate body.
+
 ## Installation
 
 1. [Download 900001212.zip](https://github.com/Infiltrator-Projects/Mercedes-Benz-W212-Part-2/raw/refs/heads/main/production/900001212.zip).
