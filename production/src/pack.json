@@ -1,0 +1,1973 @@
+{
+  "id": "900001212",
+  "repo": "Mercedes-Benz-W212-Part-2",
+  "pack": "W212-Part-2",
+  "series": 212,
+  "brand": "MB",
+  "mark": "W212",
+  "title": "Mercedes-Benz W212 · Part 2",
+  "note": "Mercedes-Benz W212 · Part 2 covers 32 configurations with in-game availability spanning 2009–2016. Individual variants retain their own years, power, speed, weight and capacity.",
+  "description": "Mercedes-Benz W212 · Part 2 covers 32 configurations with in-game availability spanning 2009–2016. Individual variants retain their own years, power, speed, weight and capacity.",
+  "tags": [
+    "0",
+    "2",
+    "4"
+  ],
+  "gears": 4,
+  "rpm": 24,
+  "cylinders": 4,
+  "vehicles": {
+    "s212_e200": {
+      "name": "Mercedes-Benz E 200 (S212)",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$LIGHT_FORWARD 0.60500 0.66400 2.43150",
+        "$LIGHT_FORWARD -0.60500 0.66400 2.43150",
+        "$LIGHT_BLINKER 0.74644 0.68300 2.40250",
+        "$LIGHT_BLINKER -0.74644 0.68300 2.40250",
+        "$LIGHT_BACKWARD 0.61800 0.77200 -2.42250",
+        "$LIGHT_BACKWARD -0.61800 0.77200 -2.42250",
+        "$LIGHT_BLINKER 0.71700 0.79400 -2.41250",
+        "$LIGHT_BLINKER -0.71700 0.79400 -2.41250",
+        "$PARTICLE_MOVEMENT vehicle_medium 0.45500 0.22700 -2.41950",
+        "$NAME_STR \"Mercedes-Benz E 200 (S212)\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 225",
+        "$MOVEMENT_POWER_KW 135",
+        "$MOVEMENT_EMPTY_WEIGHT 1.760",
+        "$RESOURCE_CAPACITY 5",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$AVAILABLE 2013 2016",
+        "$COUNTRY 39003",
+        "$SKILL_PERSONAL 1"
+      ],
+      "count": 13,
+      "speed": 225,
+      "siren": false,
+      "paint": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "gears": [
+        19.325,
+        49.949,
+        87.051,
+        129.103,
+        175.269,
+        225
+      ],
+      "source": {
+        "main": "f31c237aa4af67166461f93e",
+        "lod1": "f11ce8a4c4b79a0256678c3b"
+      }
+    },
+    "s212_e200cdi": {
+      "name": "Mercedes-Benz E 200 CDI (S212)",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$LIGHT_FORWARD 0.60500 0.66400 2.43150",
+        "$LIGHT_FORWARD -0.60500 0.66400 2.43150",
+        "$LIGHT_BLINKER 0.74644 0.68300 2.40250",
+        "$LIGHT_BLINKER -0.74644 0.68300 2.40250",
+        "$LIGHT_BACKWARD 0.61800 0.77200 -2.42250",
+        "$LIGHT_BACKWARD -0.61800 0.77200 -2.42250",
+        "$LIGHT_BLINKER 0.71700 0.79400 -2.41250",
+        "$LIGHT_BLINKER -0.71700 0.79400 -2.41250",
+        "$PARTICLE_MOVEMENT vehicle_medium 0.45500 0.22700 -2.41950",
+        "$NAME_STR \"Mercedes-Benz E 200 CDI (S212)\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 205",
+        "$MOVEMENT_POWER_KW 100",
+        "$MOVEMENT_EMPTY_WEIGHT 1.740",
+        "$RESOURCE_CAPACITY 5",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$AVAILABLE 2010 2013",
+        "$COUNTRY 39003",
+        "$SKILL_PERSONAL 1"
+      ],
+      "count": 13,
+      "speed": 205,
+      "siren": false,
+      "paint": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "gears": [
+        17.607,
+        45.509,
+        79.313,
+        117.627,
+        159.689,
+        205
+      ],
+      "source": {
+        "main": "3aebee307510716d91706f8a",
+        "lod1": "5f8042395967495bdcfe2f7b"
+      }
+    },
+    "s212_e200cgi": {
+      "name": "Mercedes-Benz E 200 CGI (S212)",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$LIGHT_FORWARD 0.60500 0.66400 2.43150",
+        "$LIGHT_FORWARD -0.60500 0.66400 2.43150",
+        "$LIGHT_BLINKER 0.74644 0.68300 2.40250",
+        "$LIGHT_BLINKER -0.74644 0.68300 2.40250",
+        "$LIGHT_BACKWARD 0.61800 0.77200 -2.42250",
+        "$LIGHT_BACKWARD -0.61800 0.77200 -2.42250",
+        "$LIGHT_BLINKER 0.71700 0.79400 -2.41250",
+        "$LIGHT_BLINKER -0.71700 0.79400 -2.41250",
+        "$PARTICLE_MOVEMENT vehicle_medium 0.45500 0.22700 -2.41950",
+        "$NAME_STR \"Mercedes-Benz E 200 CGI (S212)\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 225",
+        "$MOVEMENT_POWER_KW 135",
+        "$MOVEMENT_EMPTY_WEIGHT 1.760",
+        "$RESOURCE_CAPACITY 5",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$AVAILABLE 2010 2013",
+        "$COUNTRY 39003",
+        "$SKILL_PERSONAL 1"
+      ],
+      "count": 13,
+      "speed": 225,
+      "siren": false,
+      "paint": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "gears": [
+        19.325,
+        49.949,
+        87.051,
+        129.103,
+        175.269,
+        225
+      ],
+      "source": {
+        "main": "3aebee307510716d91706f8a",
+        "lod1": "5f8042395967495bdcfe2f7b"
+      }
+    },
+    "s212_e220bluetec": {
+      "name": "Mercedes-Benz E 220 BlueTEC (S212)",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$LIGHT_FORWARD 0.60500 0.66400 2.43150",
+        "$LIGHT_FORWARD -0.60500 0.66400 2.43150",
+        "$LIGHT_BLINKER 0.74644 0.68300 2.40250",
+        "$LIGHT_BLINKER -0.74644 0.68300 2.40250",
+        "$LIGHT_BACKWARD 0.61800 0.77200 -2.42250",
+        "$LIGHT_BACKWARD -0.61800 0.77200 -2.42250",
+        "$LIGHT_BLINKER 0.71700 0.79400 -2.41250",
+        "$LIGHT_BLINKER -0.71700 0.79400 -2.41250",
+        "$PARTICLE_MOVEMENT vehicle_medium 0.45500 0.22700 -2.41950",
+        "$NAME_STR \"Mercedes-Benz E 220 BlueTEC (S212)\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 220",
+        "$MOVEMENT_POWER_KW 125",
+        "$MOVEMENT_EMPTY_WEIGHT 1.800",
+        "$RESOURCE_CAPACITY 5",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$AVAILABLE 2014 2016",
+        "$COUNTRY 39003",
+        "$SKILL_PERSONAL 1"
+      ],
+      "count": 13,
+      "speed": 220,
+      "siren": false,
+      "paint": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "gears": [
+        18.895,
+        48.839,
+        85.116,
+        126.234,
+        171.374,
+        220
+      ],
+      "source": {
+        "main": "f31c237aa4af67166461f93e",
+        "lod1": "f11ce8a4c4b79a0256678c3b"
+      }
+    },
+    "s212_e220cdi": {
+      "name": "Mercedes-Benz E 220 CDI (S212)",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$LIGHT_FORWARD 0.60500 0.66400 2.43150",
+        "$LIGHT_FORWARD -0.60500 0.66400 2.43150",
+        "$LIGHT_BLINKER 0.74644 0.68300 2.40250",
+        "$LIGHT_BLINKER -0.74644 0.68300 2.40250",
+        "$LIGHT_BACKWARD 0.61800 0.77200 -2.42250",
+        "$LIGHT_BACKWARD -0.61800 0.77200 -2.42250",
+        "$LIGHT_BLINKER 0.71700 0.79400 -2.41250",
+        "$LIGHT_BLINKER -0.71700 0.79400 -2.41250",
+        "$PARTICLE_MOVEMENT vehicle_medium 0.45500 0.22700 -2.41950",
+        "$NAME_STR \"Mercedes-Benz E 220 CDI (S212)\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 220",
+        "$MOVEMENT_POWER_KW 125",
+        "$MOVEMENT_EMPTY_WEIGHT 1.760",
+        "$RESOURCE_CAPACITY 5",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$AVAILABLE 2009 2013",
+        "$COUNTRY 39003",
+        "$SKILL_PERSONAL 1"
+      ],
+      "count": 13,
+      "speed": 220,
+      "siren": false,
+      "paint": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "gears": [
+        18.895,
+        48.839,
+        85.116,
+        126.234,
+        171.374,
+        220
+      ],
+      "source": {
+        "main": "3aebee307510716d91706f8a",
+        "lod1": "5f8042395967495bdcfe2f7b"
+      }
+    },
+    "s212_e220cdi_police_2009": {
+      "name": "Mercedes-Benz E 220 CDI (S212) - Police [2009-2013]",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$LIGHT_FORWARD 0.60500 0.66400 2.43150",
+        "$LIGHT_FORWARD -0.60500 0.66400 2.43150",
+        "$LIGHT_BLINKER 0.74644 0.68300 2.40250",
+        "$LIGHT_BLINKER -0.74644 0.68300 2.40250",
+        "$LIGHT_BACKWARD 0.61800 0.77200 -2.42250",
+        "$LIGHT_BACKWARD -0.61800 0.77200 -2.42250",
+        "$LIGHT_BLINKER 0.71700 0.79400 -2.41250",
+        "$LIGHT_BLINKER -0.71700 0.79400 -2.41250",
+        "$SIREN_POINT -0.46700 1.59400 0.13050",
+        "$SIREN_POINT 0.46700 1.59400 0.13050",
+        "$PARTICLE_MOVEMENT vehicle_medium 0.45500 0.22700 -2.41950",
+        "$NAME_STR \"Mercedes-Benz E 220 CDI (S212) - Police [2009-2013]\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 220",
+        "$MOVEMENT_POWER_KW 125",
+        "$MOVEMENT_EMPTY_WEIGHT 1.83",
+        "$RESOURCE_CAPACITY 5",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$AVAILABLE 2009 2013",
+        "$COUNTRY 39003",
+        "$SKILL_POLICECAR 1",
+        "$FAMILY 900001212/s212_e220cdi"
+      ],
+      "count": 1,
+      "speed": 220,
+      "siren": true,
+      "paint": [
+        13
+      ],
+      "gears": [
+        18.895,
+        48.839,
+        85.116,
+        126.234,
+        171.374,
+        220
+      ],
+      "source": {
+        "main": "bf365f24a72c9b213da1ff76",
+        "lod1": "b9d3dcf9303d8c835d0d9218"
+      }
+    },
+    "s212_e220cdi_police_2013": {
+      "name": "Mercedes-Benz E 220 CDI (S212) - Police [2013-2014]",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$LIGHT_FORWARD 0.60500 0.66400 2.43150",
+        "$LIGHT_FORWARD -0.60500 0.66400 2.43150",
+        "$LIGHT_BLINKER 0.74644 0.68300 2.40250",
+        "$LIGHT_BLINKER -0.74644 0.68300 2.40250",
+        "$LIGHT_BACKWARD 0.61800 0.77200 -2.42250",
+        "$LIGHT_BACKWARD -0.61800 0.77200 -2.42250",
+        "$LIGHT_BLINKER 0.71700 0.79400 -2.41250",
+        "$LIGHT_BLINKER -0.71700 0.79400 -2.41250",
+        "$SIREN_POINT -0.46700 1.59400 0.13050",
+        "$SIREN_POINT 0.46700 1.59400 0.13050",
+        "$PARTICLE_MOVEMENT vehicle_medium 0.45500 0.22700 -2.41950",
+        "$NAME_STR \"Mercedes-Benz E 220 CDI (S212) - Police [2013-2014]\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 220",
+        "$MOVEMENT_POWER_KW 125",
+        "$MOVEMENT_EMPTY_WEIGHT 1.85",
+        "$RESOURCE_CAPACITY 5",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$AVAILABLE 2013 2014",
+        "$COUNTRY 39003",
+        "$SKILL_POLICECAR 1"
+      ],
+      "count": 1,
+      "speed": 220,
+      "siren": true,
+      "paint": [
+        13
+      ],
+      "gears": [
+        18.895,
+        48.839,
+        85.116,
+        126.234,
+        171.374,
+        220
+      ],
+      "source": {
+        "main": "5ffc74cd6baeaa4964b657db",
+        "lod1": "ba2b1d623c9503d2ec2550a4"
+      }
+    },
+    "s212_e250": {
+      "name": "Mercedes-Benz E 250 (S212)",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$LIGHT_FORWARD 0.60500 0.66400 2.43150",
+        "$LIGHT_FORWARD -0.60500 0.66400 2.43150",
+        "$LIGHT_BLINKER 0.74644 0.68300 2.40250",
+        "$LIGHT_BLINKER -0.74644 0.68300 2.40250",
+        "$LIGHT_BACKWARD 0.61800 0.77200 -2.42250",
+        "$LIGHT_BACKWARD -0.61800 0.77200 -2.42250",
+        "$LIGHT_BLINKER 0.71700 0.79400 -2.41250",
+        "$LIGHT_BLINKER -0.71700 0.79400 -2.41250",
+        "$PARTICLE_MOVEMENT vehicle_medium 0.45500 0.22700 -2.41950",
+        "$NAME_STR \"Mercedes-Benz E 250 (S212)\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 235",
+        "$MOVEMENT_POWER_KW 155",
+        "$MOVEMENT_EMPTY_WEIGHT 1.790",
+        "$RESOURCE_CAPACITY 5",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$AVAILABLE 2013 2016",
+        "$COUNTRY 39003",
+        "$SKILL_PERSONAL 1"
+      ],
+      "count": 13,
+      "speed": 235,
+      "siren": false,
+      "paint": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "gears": [
+        20.184,
+        52.169,
+        90.919,
+        134.841,
+        183.058,
+        235
+      ],
+      "source": {
+        "main": "f31c237aa4af67166461f93e",
+        "lod1": "f11ce8a4c4b79a0256678c3b"
+      }
+    },
+    "s212_e250bluetec": {
+      "name": "Mercedes-Benz E 250 BlueTEC (S212)",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$LIGHT_FORWARD 0.60500 0.66400 2.43150",
+        "$LIGHT_FORWARD -0.60500 0.66400 2.43150",
+        "$LIGHT_BLINKER 0.74644 0.68300 2.40250",
+        "$LIGHT_BLINKER -0.74644 0.68300 2.40250",
+        "$LIGHT_BACKWARD 0.61800 0.77200 -2.42250",
+        "$LIGHT_BACKWARD -0.61800 0.77200 -2.42250",
+        "$LIGHT_BLINKER 0.71700 0.79400 -2.41250",
+        "$LIGHT_BLINKER -0.71700 0.79400 -2.41250",
+        "$PARTICLE_MOVEMENT vehicle_medium 0.45500 0.22700 -2.41950",
+        "$NAME_STR \"Mercedes-Benz E 250 BlueTEC (S212)\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 230",
+        "$MOVEMENT_POWER_KW 150",
+        "$MOVEMENT_EMPTY_WEIGHT 1.820",
+        "$RESOURCE_CAPACITY 5",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$AVAILABLE 2014 2016",
+        "$COUNTRY 39003",
+        "$SKILL_PERSONAL 1"
+      ],
+      "count": 13,
+      "speed": 230,
+      "siren": false,
+      "paint": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "gears": [
+        19.754,
+        51.059,
+        88.985,
+        131.972,
+        179.163,
+        230
+      ],
+      "source": {
+        "main": "f31c237aa4af67166461f93e",
+        "lod1": "f11ce8a4c4b79a0256678c3b"
+      }
+    },
+    "s212_e250bluetec_police": {
+      "name": "Mercedes-Benz E 250 BlueTEC (S212) - Police",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$LIGHT_FORWARD 0.60500 0.66400 2.43150",
+        "$LIGHT_FORWARD -0.60500 0.66400 2.43150",
+        "$LIGHT_BLINKER 0.74644 0.68300 2.40250",
+        "$LIGHT_BLINKER -0.74644 0.68300 2.40250",
+        "$LIGHT_BACKWARD 0.61800 0.77200 -2.42250",
+        "$LIGHT_BACKWARD -0.61800 0.77200 -2.42250",
+        "$LIGHT_BLINKER 0.71700 0.79400 -2.41250",
+        "$LIGHT_BLINKER -0.71700 0.79400 -2.41250",
+        "$SIREN_POINT -0.46700 1.59400 0.13050",
+        "$SIREN_POINT 0.46700 1.59400 0.13050",
+        "$PARTICLE_MOVEMENT vehicle_medium 0.45500 0.22700 -2.41950",
+        "$NAME_STR \"Mercedes-Benz E 250 BlueTEC (S212) - Police\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 230",
+        "$MOVEMENT_POWER_KW 150",
+        "$MOVEMENT_EMPTY_WEIGHT 1.91",
+        "$RESOURCE_CAPACITY 5",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$AVAILABLE 2014 2016",
+        "$COUNTRY 39003",
+        "$SKILL_POLICECAR 1",
+        "$FAMILY 900001212/s212_e250bluetec"
+      ],
+      "count": 1,
+      "speed": 230,
+      "siren": true,
+      "paint": [
+        13
+      ],
+      "gears": [
+        19.754,
+        51.059,
+        88.985,
+        131.972,
+        179.163,
+        230
+      ],
+      "source": {
+        "main": "5ffc74cd6baeaa4964b657db",
+        "lod1": "ba2b1d623c9503d2ec2550a4"
+      }
+    },
+    "s212_e250bluetec_4m_police": {
+      "name": "Mercedes-Benz E 250 BlueTEC 4MATIC (S212) - Police",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$LIGHT_FORWARD 0.60500 0.66400 2.43150",
+        "$LIGHT_FORWARD -0.60500 0.66400 2.43150",
+        "$LIGHT_BLINKER 0.74644 0.68300 2.40250",
+        "$LIGHT_BLINKER -0.74644 0.68300 2.40250",
+        "$LIGHT_BACKWARD 0.61800 0.77200 -2.42250",
+        "$LIGHT_BACKWARD -0.61800 0.77200 -2.42250",
+        "$LIGHT_BLINKER 0.71700 0.79400 -2.41250",
+        "$LIGHT_BLINKER -0.71700 0.79400 -2.41250",
+        "$SIREN_POINT -0.46700 1.59400 0.13050",
+        "$SIREN_POINT 0.46700 1.59400 0.13050",
+        "$PARTICLE_MOVEMENT vehicle_medium 0.45500 0.22700 -2.41950",
+        "$NAME_STR \"Mercedes-Benz E 250 BlueTEC 4MATIC (S212) - Police\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 230",
+        "$MOVEMENT_POWER_KW 150",
+        "$MOVEMENT_EMPTY_WEIGHT 1.98",
+        "$RESOURCE_CAPACITY 5",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$AVAILABLE 2014 2016",
+        "$COUNTRY 39003",
+        "$SKILL_POLICECAR 1"
+      ],
+      "count": 1,
+      "speed": 230,
+      "siren": true,
+      "paint": [
+        13
+      ],
+      "gears": [
+        19.754,
+        51.059,
+        88.985,
+        131.972,
+        179.163,
+        230
+      ],
+      "source": {
+        "main": "5ffc74cd6baeaa4964b657db",
+        "lod1": "ba2b1d623c9503d2ec2550a4"
+      }
+    },
+    "s212_e250cdi": {
+      "name": "Mercedes-Benz E 250 CDI (S212)",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$LIGHT_FORWARD 0.60500 0.66400 2.43150",
+        "$LIGHT_FORWARD -0.60500 0.66400 2.43150",
+        "$LIGHT_BLINKER 0.74644 0.68300 2.40250",
+        "$LIGHT_BLINKER -0.74644 0.68300 2.40250",
+        "$LIGHT_BACKWARD 0.61800 0.77200 -2.42250",
+        "$LIGHT_BACKWARD -0.61800 0.77200 -2.42250",
+        "$LIGHT_BLINKER 0.71700 0.79400 -2.41250",
+        "$LIGHT_BLINKER -0.71700 0.79400 -2.41250",
+        "$PARTICLE_MOVEMENT vehicle_medium 0.45500 0.22700 -2.41950",
+        "$NAME_STR \"Mercedes-Benz E 250 CDI (S212)\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 230",
+        "$MOVEMENT_POWER_KW 150",
+        "$MOVEMENT_EMPTY_WEIGHT 1.77",
+        "$RESOURCE_CAPACITY 5",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$AVAILABLE 2009 2013",
+        "$COUNTRY 39003",
+        "$SKILL_PERSONAL 1"
+      ],
+      "count": 13,
+      "speed": 230,
+      "siren": false,
+      "paint": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "gears": [
+        19.754,
+        51.059,
+        88.985,
+        131.972,
+        179.163,
+        230
+      ],
+      "source": {
+        "main": "3aebee307510716d91706f8a",
+        "lod1": "5f8042395967495bdcfe2f7b"
+      }
+    },
+    "s212_e250cdi_taxi": {
+      "name": "Mercedes-Benz E 250 CDI (S212) - Taxi",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$LIGHT_FORWARD 0.60500 0.66400 2.43150",
+        "$LIGHT_FORWARD -0.60500 0.66400 2.43150",
+        "$LIGHT_BLINKER 0.74644 0.68300 2.40250",
+        "$LIGHT_BLINKER -0.74644 0.68300 2.40250",
+        "$LIGHT_BACKWARD 0.61800 0.77200 -2.42250",
+        "$LIGHT_BACKWARD -0.61800 0.77200 -2.42250",
+        "$LIGHT_BLINKER 0.71700 0.79400 -2.41250",
+        "$LIGHT_BLINKER -0.71700 0.79400 -2.41250",
+        "$PARTICLE_MOVEMENT vehicle_medium 0.45500 0.22700 -2.41950",
+        "$NAME_STR \"Mercedes-Benz E 250 CDI (S212) - Taxi\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 230",
+        "$MOVEMENT_POWER_KW 150",
+        "$MOVEMENT_EMPTY_WEIGHT 1.77",
+        "$RESOURCE_CAPACITY 5",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$AVAILABLE 2009 2013",
+        "$COUNTRY 39003"
+      ],
+      "count": 7,
+      "speed": 230,
+      "siren": false,
+      "paint": [
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20
+      ],
+      "gears": [
+        19.754,
+        51.059,
+        88.985,
+        131.972,
+        179.163,
+        230
+      ],
+      "source": {
+        "main": "d4a442ec5b573e589eefc70a",
+        "lod1": "0d7fffbca4f01c92d00a55f9"
+      }
+    },
+    "s212_e250cdi_police": {
+      "name": "Mercedes-Benz E 250 CDI (S212) - Police",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$LIGHT_FORWARD 0.60500 0.66400 2.43150",
+        "$LIGHT_FORWARD -0.60500 0.66400 2.43150",
+        "$LIGHT_BLINKER 0.74644 0.68300 2.40250",
+        "$LIGHT_BLINKER -0.74644 0.68300 2.40250",
+        "$LIGHT_BACKWARD 0.61800 0.77200 -2.42250",
+        "$LIGHT_BACKWARD -0.61800 0.77200 -2.42250",
+        "$LIGHT_BLINKER 0.71700 0.79400 -2.41250",
+        "$LIGHT_BLINKER -0.71700 0.79400 -2.41250",
+        "$SIREN_POINT -0.46700 1.59400 0.13050",
+        "$SIREN_POINT 0.46700 1.59400 0.13050",
+        "$PARTICLE_MOVEMENT vehicle_medium 0.45500 0.22700 -2.41950",
+        "$NAME_STR \"Mercedes-Benz E 250 CDI (S212) - Police\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 230",
+        "$MOVEMENT_POWER_KW 150",
+        "$MOVEMENT_EMPTY_WEIGHT 1.82",
+        "$RESOURCE_CAPACITY 5",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$AVAILABLE 2009 2013",
+        "$COUNTRY 39003",
+        "$SKILL_POLICECAR 1",
+        "$FAMILY 900001212/s212_e250cdi"
+      ],
+      "count": 1,
+      "speed": 230,
+      "siren": true,
+      "paint": [
+        13
+      ],
+      "gears": [
+        19.754,
+        51.059,
+        88.985,
+        131.972,
+        179.163,
+        230
+      ],
+      "source": {
+        "main": "bf365f24a72c9b213da1ff76",
+        "lod1": "b9d3dcf9303d8c835d0d9218"
+      }
+    },
+    "s212_e250cgi": {
+      "name": "Mercedes-Benz E 250 CGI (S212)",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$LIGHT_FORWARD 0.60500 0.66400 2.43150",
+        "$LIGHT_FORWARD -0.60500 0.66400 2.43150",
+        "$LIGHT_BLINKER 0.74644 0.68300 2.40250",
+        "$LIGHT_BLINKER -0.74644 0.68300 2.40250",
+        "$LIGHT_BACKWARD 0.61800 0.77200 -2.42250",
+        "$LIGHT_BACKWARD -0.61800 0.77200 -2.42250",
+        "$LIGHT_BLINKER 0.71700 0.79400 -2.41250",
+        "$LIGHT_BLINKER -0.71700 0.79400 -2.41250",
+        "$PARTICLE_MOVEMENT vehicle_medium 0.45500 0.22700 -2.41950",
+        "$NAME_STR \"Mercedes-Benz E 250 CGI (S212)\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 230",
+        "$MOVEMENT_POWER_KW 150",
+        "$MOVEMENT_EMPTY_WEIGHT 1.770",
+        "$RESOURCE_CAPACITY 5",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$AVAILABLE 2010 2013",
+        "$COUNTRY 39003",
+        "$SKILL_PERSONAL 1"
+      ],
+      "count": 13,
+      "speed": 230,
+      "siren": false,
+      "paint": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "gears": [
+        19.754,
+        51.059,
+        88.985,
+        131.972,
+        179.163,
+        230
+      ],
+      "source": {
+        "main": "3aebee307510716d91706f8a",
+        "lod1": "5f8042395967495bdcfe2f7b"
+      }
+    },
+    "s212_e300bluetechybrid": {
+      "name": "Mercedes-Benz E 300 BlueTEC HYBRID (S212)",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$LIGHT_FORWARD 0.60500 0.66400 2.43150",
+        "$LIGHT_FORWARD -0.60500 0.66400 2.43150",
+        "$LIGHT_BLINKER 0.74644 0.68300 2.40250",
+        "$LIGHT_BLINKER -0.74644 0.68300 2.40250",
+        "$LIGHT_BACKWARD 0.61800 0.77200 -2.42250",
+        "$LIGHT_BACKWARD -0.61800 0.77200 -2.42250",
+        "$LIGHT_BLINKER 0.71700 0.79400 -2.41250",
+        "$LIGHT_BLINKER -0.71700 0.79400 -2.41250",
+        "$PARTICLE_MOVEMENT vehicle_medium 0.45500 0.22700 -2.41950",
+        "$NAME_STR \"Mercedes-Benz E 300 BlueTEC HYBRID (S212)\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 232",
+        "$MOVEMENT_POWER_KW 170",
+        "$MOVEMENT_EMPTY_WEIGHT 1.950",
+        "$RESOURCE_CAPACITY 5",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$AVAILABLE 2012 2015",
+        "$COUNTRY 39003",
+        "$SKILL_PERSONAL 1"
+      ],
+      "count": 13,
+      "speed": 232,
+      "siren": false,
+      "paint": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "gears": [
+        19.926,
+        51.503,
+        89.759,
+        133.12,
+        180.721,
+        232
+      ],
+      "source": {
+        "main": "3aebee307510716d91706f8a",
+        "lod1": "5f8042395967495bdcfe2f7b"
+      }
+    },
+    "s212_e3504matic": {
+      "name": "Mercedes-Benz E 350 4MATIC (S212)",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$LIGHT_FORWARD 0.60500 0.66400 2.43150",
+        "$LIGHT_FORWARD -0.60500 0.66400 2.43150",
+        "$LIGHT_BLINKER 0.74644 0.68300 2.40250",
+        "$LIGHT_BLINKER -0.74644 0.68300 2.40250",
+        "$LIGHT_BACKWARD 0.61800 0.77200 -2.42250",
+        "$LIGHT_BACKWARD -0.61800 0.77200 -2.42250",
+        "$LIGHT_BLINKER 0.71700 0.79400 -2.41250",
+        "$LIGHT_BLINKER -0.71700 0.79400 -2.41250",
+        "$PARTICLE_MOVEMENT vehicle_medium 0.45500 0.22700 -2.41950",
+        "$NAME_STR \"Mercedes-Benz E 350 4MATIC (S212)\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 245",
+        "$MOVEMENT_POWER_KW 200",
+        "$MOVEMENT_EMPTY_WEIGHT 1.974",
+        "$RESOURCE_CAPACITY 5",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$AVAILABLE 2010 2011",
+        "$COUNTRY 39003",
+        "$SKILL_PERSONAL 1"
+      ],
+      "count": 13,
+      "speed": 245,
+      "siren": false,
+      "paint": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "gears": [
+        21.043,
+        54.389,
+        94.788,
+        140.579,
+        190.848,
+        245
+      ],
+      "source": {
+        "main": "3aebee307510716d91706f8a",
+        "lod1": "5f8042395967495bdcfe2f7b"
+      }
+    },
+    "s212_e350_2011": {
+      "name": "Mercedes-Benz E 350 (S212) [2011-2013]",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$LIGHT_FORWARD 0.60500 0.66400 2.43150",
+        "$LIGHT_FORWARD -0.60500 0.66400 2.43150",
+        "$LIGHT_BLINKER 0.74644 0.68300 2.40250",
+        "$LIGHT_BLINKER -0.74644 0.68300 2.40250",
+        "$LIGHT_BACKWARD 0.61800 0.77200 -2.42250",
+        "$LIGHT_BACKWARD -0.61800 0.77200 -2.42250",
+        "$LIGHT_BLINKER 0.71700 0.79400 -2.41250",
+        "$LIGHT_BLINKER -0.71700 0.79400 -2.41250",
+        "$PARTICLE_MOVEMENT vehicle_medium 0.45500 0.22700 -2.41950",
+        "$NAME_STR \"Mercedes-Benz E 350 (S212) [2011-2013]\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 250",
+        "$MOVEMENT_POWER_KW 225",
+        "$MOVEMENT_EMPTY_WEIGHT 1.850",
+        "$RESOURCE_CAPACITY 5",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$AVAILABLE 2011 2013",
+        "$COUNTRY 39003",
+        "$SKILL_PERSONAL 1"
+      ],
+      "count": 13,
+      "speed": 250,
+      "siren": false,
+      "paint": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "gears": [
+        21.472,
+        55.499,
+        96.723,
+        143.448,
+        194.743,
+        250
+      ],
+      "source": {
+        "main": "3aebee307510716d91706f8a",
+        "lod1": "5f8042395967495bdcfe2f7b"
+      }
+    },
+    "s212_e350_2013": {
+      "name": "Mercedes-Benz E 350 (S212) [2013-2014]",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$LIGHT_FORWARD 0.60500 0.66400 2.43150",
+        "$LIGHT_FORWARD -0.60500 0.66400 2.43150",
+        "$LIGHT_BLINKER 0.74644 0.68300 2.40250",
+        "$LIGHT_BLINKER -0.74644 0.68300 2.40250",
+        "$LIGHT_BACKWARD 0.61800 0.77200 -2.42250",
+        "$LIGHT_BACKWARD -0.61800 0.77200 -2.42250",
+        "$LIGHT_BLINKER 0.71700 0.79400 -2.41250",
+        "$LIGHT_BLINKER -0.71700 0.79400 -2.41250",
+        "$PARTICLE_MOVEMENT vehicle_medium 0.45500 0.22700 -2.41950",
+        "$NAME_STR \"Mercedes-Benz E 350 (S212) [2013-2014]\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 250",
+        "$MOVEMENT_POWER_KW 225",
+        "$MOVEMENT_EMPTY_WEIGHT 1.870",
+        "$RESOURCE_CAPACITY 5",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$AVAILABLE 2013 2014",
+        "$COUNTRY 39003",
+        "$SKILL_PERSONAL 1"
+      ],
+      "count": 13,
+      "speed": 250,
+      "siren": false,
+      "paint": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "gears": [
+        21.472,
+        55.499,
+        96.723,
+        143.448,
+        194.743,
+        250
+      ],
+      "source": {
+        "main": "f31c237aa4af67166461f93e",
+        "lod1": "f11ce8a4c4b79a0256678c3b"
+      }
+    },
+    "s212_e350cdi_police": {
+      "name": "Mercedes-Benz E 350 CDI (S212) - Police",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$LIGHT_FORWARD 0.60500 0.66400 2.43150",
+        "$LIGHT_FORWARD -0.60500 0.66400 2.43150",
+        "$LIGHT_BLINKER 0.74644 0.68300 2.40250",
+        "$LIGHT_BLINKER -0.74644 0.68300 2.40250",
+        "$LIGHT_BACKWARD 0.61800 0.77200 -2.42250",
+        "$LIGHT_BACKWARD -0.61800 0.77200 -2.42250",
+        "$LIGHT_BLINKER 0.71700 0.79400 -2.41250",
+        "$LIGHT_BLINKER -0.71700 0.79400 -2.41250",
+        "$SIREN_POINT -0.46700 1.59400 0.13050",
+        "$SIREN_POINT 0.46700 1.59400 0.13050",
+        "$PARTICLE_MOVEMENT vehicle_medium 0.45500 0.22700 -2.41950",
+        "$NAME_STR \"Mercedes-Benz E 350 CDI (S212) - Police\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 250",
+        "$MOVEMENT_POWER_KW 190",
+        "$MOVEMENT_EMPTY_WEIGHT 2.02",
+        "$RESOURCE_CAPACITY 5",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$AVAILABLE 2013 2013",
+        "$COUNTRY 39003",
+        "$SKILL_POLICECAR 1",
+        "$FAMILY 900001212/s212_e350cdi_2010"
+      ],
+      "count": 1,
+      "speed": 250,
+      "siren": true,
+      "paint": [
+        13
+      ],
+      "gears": [
+        21.472,
+        55.499,
+        96.723,
+        143.448,
+        194.743,
+        250
+      ],
+      "source": {
+        "main": "5ffc74cd6baeaa4964b657db",
+        "lod1": "ba2b1d623c9503d2ec2550a4"
+      }
+    },
+    "s212_e350bluetec": {
+      "name": "Mercedes-Benz E 350 BlueTEC (S212)",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$LIGHT_FORWARD 0.60500 0.66400 2.43150",
+        "$LIGHT_FORWARD -0.60500 0.66400 2.43150",
+        "$LIGHT_BLINKER 0.74644 0.68300 2.40250",
+        "$LIGHT_BLINKER -0.74644 0.68300 2.40250",
+        "$LIGHT_BACKWARD 0.61800 0.77200 -2.42250",
+        "$LIGHT_BACKWARD -0.61800 0.77200 -2.42250",
+        "$LIGHT_BLINKER 0.71700 0.79400 -2.41250",
+        "$LIGHT_BLINKER -0.71700 0.79400 -2.41250",
+        "$PARTICLE_MOVEMENT vehicle_medium 0.45500 0.22700 -2.41950",
+        "$NAME_STR \"Mercedes-Benz E 350 BlueTEC (S212)\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 250",
+        "$MOVEMENT_POWER_KW 190",
+        "$MOVEMENT_EMPTY_WEIGHT 1.960",
+        "$RESOURCE_CAPACITY 5",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$AVAILABLE 2014 2016",
+        "$COUNTRY 39003",
+        "$SKILL_PERSONAL 1"
+      ],
+      "count": 13,
+      "speed": 250,
+      "siren": false,
+      "paint": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "gears": [
+        21.472,
+        55.499,
+        96.723,
+        143.448,
+        194.743,
+        250
+      ],
+      "source": {
+        "main": "f31c237aa4af67166461f93e",
+        "lod1": "f11ce8a4c4b79a0256678c3b"
+      }
+    },
+    "s212_e350cdi_2009": {
+      "name": "Mercedes-Benz E 350 CDI (S212) [170 kW]",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$LIGHT_FORWARD 0.60500 0.66400 2.43150",
+        "$LIGHT_FORWARD -0.60500 0.66400 2.43150",
+        "$LIGHT_BLINKER 0.74644 0.68300 2.40250",
+        "$LIGHT_BLINKER -0.74644 0.68300 2.40250",
+        "$LIGHT_BACKWARD 0.61800 0.77200 -2.42250",
+        "$LIGHT_BACKWARD -0.61800 0.77200 -2.42250",
+        "$LIGHT_BLINKER 0.71700 0.79400 -2.41250",
+        "$LIGHT_BLINKER -0.71700 0.79400 -2.41250",
+        "$PARTICLE_MOVEMENT vehicle_medium 0.45500 0.22700 -2.41950",
+        "$NAME_STR \"Mercedes-Benz E 350 CDI (S212) [170 kW]\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 240",
+        "$MOVEMENT_POWER_KW 170",
+        "$MOVEMENT_EMPTY_WEIGHT 1.900",
+        "$RESOURCE_CAPACITY 5",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$AVAILABLE 2009 2010",
+        "$COUNTRY 39003",
+        "$SKILL_PERSONAL 1"
+      ],
+      "count": 13,
+      "speed": 240,
+      "siren": false,
+      "paint": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "gears": [
+        20.613,
+        53.279,
+        92.854,
+        137.71,
+        186.953,
+        240
+      ],
+      "source": {
+        "main": "3aebee307510716d91706f8a",
+        "lod1": "5f8042395967495bdcfe2f7b"
+      }
+    },
+    "s212_e350cdi_2010": {
+      "name": "Mercedes-Benz E 350 CDI (S212) [195 kW]",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$LIGHT_FORWARD 0.60500 0.66400 2.43150",
+        "$LIGHT_FORWARD -0.60500 0.66400 2.43150",
+        "$LIGHT_BLINKER 0.74644 0.68300 2.40250",
+        "$LIGHT_BLINKER -0.74644 0.68300 2.40250",
+        "$LIGHT_BACKWARD 0.61800 0.77200 -2.42250",
+        "$LIGHT_BACKWARD -0.61800 0.77200 -2.42250",
+        "$LIGHT_BLINKER 0.71700 0.79400 -2.41250",
+        "$LIGHT_BLINKER -0.71700 0.79400 -2.41250",
+        "$PARTICLE_MOVEMENT vehicle_medium 0.45500 0.22700 -2.41950",
+        "$NAME_STR \"Mercedes-Benz E 350 CDI (S212) [195 kW]\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 250",
+        "$MOVEMENT_POWER_KW 195",
+        "$MOVEMENT_EMPTY_WEIGHT 1.910",
+        "$RESOURCE_CAPACITY 5",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$AVAILABLE 2010 2013",
+        "$COUNTRY 39003",
+        "$SKILL_PERSONAL 1"
+      ],
+      "count": 13,
+      "speed": 250,
+      "siren": false,
+      "paint": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "gears": [
+        21.472,
+        55.499,
+        96.723,
+        143.448,
+        194.743,
+        250
+      ],
+      "source": {
+        "main": "3aebee307510716d91706f8a",
+        "lod1": "5f8042395967495bdcfe2f7b"
+      }
+    },
+    "s212_e350cgi": {
+      "name": "Mercedes-Benz E 350 CGI (S212)",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$LIGHT_FORWARD 0.60500 0.66400 2.43150",
+        "$LIGHT_FORWARD -0.60500 0.66400 2.43150",
+        "$LIGHT_BLINKER 0.74644 0.68300 2.40250",
+        "$LIGHT_BLINKER -0.74644 0.68300 2.40250",
+        "$LIGHT_BACKWARD 0.61800 0.77200 -2.42250",
+        "$LIGHT_BACKWARD -0.61800 0.77200 -2.42250",
+        "$LIGHT_BLINKER 0.71700 0.79400 -2.41250",
+        "$LIGHT_BLINKER -0.71700 0.79400 -2.41250",
+        "$PARTICLE_MOVEMENT vehicle_medium 0.45500 0.22700 -2.41950",
+        "$NAME_STR \"Mercedes-Benz E 350 CGI (S212)\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 250",
+        "$MOVEMENT_POWER_KW 215",
+        "$MOVEMENT_EMPTY_WEIGHT 1.840",
+        "$RESOURCE_CAPACITY 5",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$AVAILABLE 2009 2011",
+        "$COUNTRY 39003",
+        "$SKILL_PERSONAL 1"
+      ],
+      "count": 13,
+      "speed": 250,
+      "siren": false,
+      "paint": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "gears": [
+        21.472,
+        55.499,
+        96.723,
+        143.448,
+        194.743,
+        250
+      ],
+      "source": {
+        "main": "3aebee307510716d91706f8a",
+        "lod1": "5f8042395967495bdcfe2f7b"
+      }
+    },
+    "s212_e400": {
+      "name": "Mercedes-Benz E 400 (S212)",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$LIGHT_FORWARD 0.60500 0.66400 2.43150",
+        "$LIGHT_FORWARD -0.60500 0.66400 2.43150",
+        "$LIGHT_BLINKER 0.74644 0.68300 2.40250",
+        "$LIGHT_BLINKER -0.74644 0.68300 2.40250",
+        "$LIGHT_BACKWARD 0.61800 0.77200 -2.42250",
+        "$LIGHT_BACKWARD -0.61800 0.77200 -2.42250",
+        "$LIGHT_BLINKER 0.71700 0.79400 -2.41250",
+        "$LIGHT_BLINKER -0.71700 0.79400 -2.41250",
+        "$PARTICLE_MOVEMENT vehicle_medium 0.45500 0.22700 -2.41950",
+        "$NAME_STR \"Mercedes-Benz E 400 (S212)\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 250",
+        "$MOVEMENT_POWER_KW 245",
+        "$MOVEMENT_EMPTY_WEIGHT 1.900",
+        "$RESOURCE_CAPACITY 5",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$AVAILABLE 2013 2016",
+        "$COUNTRY 39003",
+        "$SKILL_PERSONAL 1"
+      ],
+      "count": 13,
+      "speed": 250,
+      "siren": false,
+      "paint": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "gears": [
+        21.472,
+        55.499,
+        96.723,
+        143.448,
+        194.743,
+        250
+      ],
+      "source": {
+        "main": "f31c237aa4af67166461f93e",
+        "lod1": "f11ce8a4c4b79a0256678c3b"
+      }
+    },
+    "s212_e500_2009": {
+      "name": "Mercedes-Benz E 500 (S212) [2009-2011]",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$LIGHT_FORWARD 0.60500 0.66400 2.43150",
+        "$LIGHT_FORWARD -0.60500 0.66400 2.43150",
+        "$LIGHT_BLINKER 0.74644 0.68300 2.40250",
+        "$LIGHT_BLINKER -0.74644 0.68300 2.40250",
+        "$LIGHT_BACKWARD 0.61800 0.77200 -2.42250",
+        "$LIGHT_BACKWARD -0.61800 0.77200 -2.42250",
+        "$LIGHT_BLINKER 0.71700 0.79400 -2.41250",
+        "$LIGHT_BLINKER -0.71700 0.79400 -2.41250",
+        "$PARTICLE_MOVEMENT vehicle_medium 0.45500 0.22700 -2.41950",
+        "$NAME_STR \"Mercedes-Benz E 500 (S212) [2009-2011]\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 250",
+        "$MOVEMENT_POWER_KW 285",
+        "$MOVEMENT_EMPTY_WEIGHT 1.950",
+        "$RESOURCE_CAPACITY 5",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$AVAILABLE 2009 2011",
+        "$COUNTRY 39003",
+        "$SKILL_PERSONAL 1"
+      ],
+      "count": 13,
+      "speed": 250,
+      "siren": false,
+      "paint": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "gears": [
+        21.472,
+        55.499,
+        96.723,
+        143.448,
+        194.743,
+        250
+      ],
+      "source": {
+        "main": "3aebee307510716d91706f8a",
+        "lod1": "5f8042395967495bdcfe2f7b"
+      }
+    },
+    "s212_e500_2011": {
+      "name": "Mercedes-Benz E 500 (S212) [2011-2013]",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$LIGHT_FORWARD 0.60500 0.66400 2.43150",
+        "$LIGHT_FORWARD -0.60500 0.66400 2.43150",
+        "$LIGHT_BLINKER 0.74644 0.68300 2.40250",
+        "$LIGHT_BLINKER -0.74644 0.68300 2.40250",
+        "$LIGHT_BACKWARD 0.61800 0.77200 -2.42250",
+        "$LIGHT_BACKWARD -0.61800 0.77200 -2.42250",
+        "$LIGHT_BLINKER 0.71700 0.79400 -2.41250",
+        "$LIGHT_BLINKER -0.71700 0.79400 -2.41250",
+        "$PARTICLE_MOVEMENT vehicle_medium 0.45500 0.22700 -2.41950",
+        "$NAME_STR \"Mercedes-Benz E 500 (S212) [2011-2013]\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 250",
+        "$MOVEMENT_POWER_KW 300",
+        "$MOVEMENT_EMPTY_WEIGHT 1.960",
+        "$RESOURCE_CAPACITY 5",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$AVAILABLE 2011 2013",
+        "$COUNTRY 39003",
+        "$SKILL_PERSONAL 1"
+      ],
+      "count": 13,
+      "speed": 250,
+      "siren": false,
+      "paint": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "gears": [
+        21.472,
+        55.499,
+        96.723,
+        143.448,
+        194.743,
+        250
+      ],
+      "source": {
+        "main": "3aebee307510716d91706f8a",
+        "lod1": "5f8042395967495bdcfe2f7b"
+      }
+    },
+    "s212_e500_2013": {
+      "name": "Mercedes-Benz E 500 (S212) [2013-2016]",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$LIGHT_FORWARD 0.60500 0.66400 2.43150",
+        "$LIGHT_FORWARD -0.60500 0.66400 2.43150",
+        "$LIGHT_BLINKER 0.74644 0.68300 2.40250",
+        "$LIGHT_BLINKER -0.74644 0.68300 2.40250",
+        "$LIGHT_BACKWARD 0.61800 0.77200 -2.42250",
+        "$LIGHT_BACKWARD -0.61800 0.77200 -2.42250",
+        "$LIGHT_BLINKER 0.71700 0.79400 -2.41250",
+        "$LIGHT_BLINKER -0.71700 0.79400 -2.41250",
+        "$PARTICLE_MOVEMENT vehicle_medium 0.45500 0.22700 -2.41950",
+        "$NAME_STR \"Mercedes-Benz E 500 (S212) [2013-2016]\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 250",
+        "$MOVEMENT_POWER_KW 300",
+        "$MOVEMENT_EMPTY_WEIGHT 1.970",
+        "$RESOURCE_CAPACITY 5",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$AVAILABLE 2013 2016",
+        "$COUNTRY 39003",
+        "$SKILL_PERSONAL 1"
+      ],
+      "count": 13,
+      "speed": 250,
+      "siren": false,
+      "paint": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "gears": [
+        21.472,
+        55.499,
+        96.723,
+        143.448,
+        194.743,
+        250
+      ],
+      "source": {
+        "main": "f31c237aa4af67166461f93e",
+        "lod1": "f11ce8a4c4b79a0256678c3b"
+      }
+    },
+    "s212_e63amg_2010": {
+      "name": "Mercedes-Benz E 63 AMG (S212) [2010-2011]",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$LIGHT_FORWARD 0.60500 0.66400 2.43150",
+        "$LIGHT_FORWARD -0.60500 0.66400 2.43150",
+        "$LIGHT_BLINKER 0.74644 0.68300 2.40250",
+        "$LIGHT_BLINKER -0.74644 0.68300 2.40250",
+        "$LIGHT_BACKWARD 0.61800 0.77200 -2.42250",
+        "$LIGHT_BACKWARD -0.61800 0.77200 -2.42250",
+        "$LIGHT_BLINKER 0.71700 0.79400 -2.41250",
+        "$LIGHT_BLINKER -0.71700 0.79400 -2.41250",
+        "$PARTICLE_MOVEMENT vehicle_medium 0.45500 0.22700 -2.41950",
+        "$NAME_STR \"Mercedes-Benz E 63 AMG (S212) [2010-2011]\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 250",
+        "$MOVEMENT_POWER_KW 386",
+        "$MOVEMENT_EMPTY_WEIGHT 1.950",
+        "$RESOURCE_CAPACITY 5",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$AVAILABLE 2010 2011",
+        "$COUNTRY 39003",
+        "$SKILL_PERSONAL 1"
+      ],
+      "count": 13,
+      "speed": 250,
+      "siren": false,
+      "paint": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "gears": [
+        21.472,
+        55.499,
+        96.723,
+        143.448,
+        194.743,
+        250
+      ],
+      "source": {
+        "main": "889aa8761c78a9491ab2b083",
+        "lod1": "1fb92370450e7c8521291eba"
+      }
+    },
+    "s212_e63amg_2011": {
+      "name": "Mercedes-Benz E 63 AMG (S212) [2011-2013]",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$LIGHT_FORWARD 0.60500 0.66400 2.43150",
+        "$LIGHT_FORWARD -0.60500 0.66400 2.43150",
+        "$LIGHT_BLINKER 0.74644 0.68300 2.40250",
+        "$LIGHT_BLINKER -0.74644 0.68300 2.40250",
+        "$LIGHT_BACKWARD 0.61800 0.77200 -2.42250",
+        "$LIGHT_BACKWARD -0.61800 0.77200 -2.42250",
+        "$LIGHT_BLINKER 0.71700 0.79400 -2.41250",
+        "$LIGHT_BLINKER -0.71700 0.79400 -2.41250",
+        "$PARTICLE_MOVEMENT vehicle_medium 0.45500 0.22700 -2.41950",
+        "$NAME_STR \"Mercedes-Benz E 63 AMG (S212) [2011-2013]\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 250",
+        "$MOVEMENT_POWER_KW 386",
+        "$MOVEMENT_EMPTY_WEIGHT 1.960",
+        "$RESOURCE_CAPACITY 5",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$AVAILABLE 2011 2013",
+        "$COUNTRY 39003",
+        "$SKILL_PERSONAL 1"
+      ],
+      "count": 13,
+      "speed": 250,
+      "siren": false,
+      "paint": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "gears": [
+        21.472,
+        55.499,
+        96.723,
+        143.448,
+        194.743,
+        250
+      ],
+      "source": {
+        "main": "889aa8761c78a9491ab2b083",
+        "lod1": "1fb92370450e7c8521291eba"
+      }
+    },
+    "s212_e63amg4matic": {
+      "name": "Mercedes-Benz E 63 AMG 4MATIC (S212)",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$LIGHT_FORWARD 0.60500 0.66400 2.43150",
+        "$LIGHT_FORWARD -0.60500 0.66400 2.43150",
+        "$LIGHT_BLINKER 0.74644 0.68300 2.40250",
+        "$LIGHT_BLINKER -0.74644 0.68300 2.40250",
+        "$LIGHT_BACKWARD 0.61800 0.77200 -2.42250",
+        "$LIGHT_BACKWARD -0.61800 0.77200 -2.42250",
+        "$LIGHT_BLINKER 0.71700 0.79400 -2.41250",
+        "$LIGHT_BLINKER -0.71700 0.79400 -2.41250",
+        "$PARTICLE_MOVEMENT vehicle_medium 0.45500 0.22700 -2.41950",
+        "$NAME_STR \"Mercedes-Benz E 63 AMG 4MATIC (S212)\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 250",
+        "$MOVEMENT_POWER_KW 410",
+        "$MOVEMENT_EMPTY_WEIGHT 1.960",
+        "$RESOURCE_CAPACITY 5",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$AVAILABLE 2013 2016",
+        "$COUNTRY 39003",
+        "$SKILL_PERSONAL 1"
+      ],
+      "count": 13,
+      "speed": 250,
+      "siren": false,
+      "paint": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "gears": [
+        21.472,
+        55.499,
+        96.723,
+        143.448,
+        194.743,
+        250
+      ],
+      "source": {
+        "main": "fedee6bf6de006f2b7e9ddba",
+        "lod1": "491b12576c24514689fcb8b1"
+      }
+    },
+    "s212_e63amgs4matic": {
+      "name": "Mercedes-Benz E 63 AMG S 4MATIC (S212)",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$LIGHT_FORWARD 0.60500 0.66400 2.43150",
+        "$LIGHT_FORWARD -0.60500 0.66400 2.43150",
+        "$LIGHT_BLINKER 0.74644 0.68300 2.40250",
+        "$LIGHT_BLINKER -0.74644 0.68300 2.40250",
+        "$LIGHT_BACKWARD 0.61800 0.77200 -2.42250",
+        "$LIGHT_BACKWARD -0.61800 0.77200 -2.42250",
+        "$LIGHT_BLINKER 0.71700 0.79400 -2.41250",
+        "$LIGHT_BLINKER -0.71700 0.79400 -2.41250",
+        "$PARTICLE_MOVEMENT vehicle_medium 0.45500 0.22700 -2.41950",
+        "$NAME_STR \"Mercedes-Benz E 63 AMG S 4MATIC (S212)\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 250",
+        "$MOVEMENT_POWER_KW 430",
+        "$MOVEMENT_EMPTY_WEIGHT 2.040",
+        "$RESOURCE_CAPACITY 5",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$AVAILABLE 2013 2016",
+        "$COUNTRY 39003",
+        "$SKILL_PERSONAL 1"
+      ],
+      "count": 13,
+      "speed": 250,
+      "siren": false,
+      "paint": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "gears": [
+        21.472,
+        55.499,
+        96.723,
+        143.448,
+        194.743,
+        250
+      ],
+      "source": {
+        "main": "fedee6bf6de006f2b7e9ddba",
+        "lod1": "491b12576c24514689fcb8b1"
+      }
+    }
+  },
+  "paints": {
+    "0": {
+      "rgb": "234568",
+      "service": 0,
+      "seams": [
+        0.302,
+        0.523,
+        0.743
+      ]
+    },
+    "1": {
+      "rgb": "d5dddb",
+      "service": 0,
+      "seams": [
+        0.302,
+        0.523,
+        0.743
+      ]
+    },
+    "2": {
+      "rgb": "21222b",
+      "service": 0,
+      "seams": [
+        0.302,
+        0.523,
+        0.743
+      ]
+    },
+    "3": {
+      "rgb": "8d2136",
+      "service": 0,
+      "seams": [
+        0.302,
+        0.523,
+        0.743
+      ]
+    },
+    "4": {
+      "rgb": "606579",
+      "service": 0,
+      "seams": [
+        0.302,
+        0.523,
+        0.743
+      ]
+    },
+    "5": {
+      "rgb": "eae8de",
+      "service": 0,
+      "seams": [
+        0.302,
+        0.523,
+        0.743
+      ]
+    },
+    "6": {
+      "rgb": "8695a1",
+      "service": 0,
+      "seams": [
+        0.302,
+        0.523,
+        0.743
+      ]
+    },
+    "7": {
+      "rgb": "405b59",
+      "service": 0,
+      "seams": [
+        0.302,
+        0.523,
+        0.743
+      ]
+    },
+    "8": {
+      "rgb": "95704c",
+      "service": 0,
+      "seams": [
+        0.302,
+        0.523,
+        0.743
+      ]
+    },
+    "9": {
+      "rgb": "354061",
+      "service": 0,
+      "seams": [
+        0.302,
+        0.523,
+        0.743
+      ]
+    },
+    "10": {
+      "rgb": "a59983",
+      "service": 0,
+      "seams": [
+        0.302,
+        0.523,
+        0.743
+      ]
+    },
+    "11": {
+      "rgb": "619698",
+      "service": 0,
+      "seams": [
+        0.302,
+        0.523,
+        0.743
+      ]
+    },
+    "12": {
+      "rgb": "524055",
+      "service": 0,
+      "seams": [
+        0.302,
+        0.523,
+        0.743
+      ]
+    },
+    "13": {
+      "rgb": "e7e8df",
+      "service": 1,
+      "seams": [
+        0.302,
+        0.523,
+        0.743
+      ]
+    },
+    "14": {
+      "rgb": "ecddbe",
+      "service": 3,
+      "seams": [
+        0.302,
+        0.523,
+        0.743
+      ]
+    },
+    "15": {
+      "rgb": "e1af27",
+      "service": 3,
+      "seams": [
+        0.302,
+        0.523,
+        0.743
+      ]
+    },
+    "16": {
+      "rgb": "e6e9ed",
+      "service": 3,
+      "seams": [
+        0.302,
+        0.523,
+        0.743
+      ]
+    },
+    "17": {
+      "rgb": "2c3443",
+      "service": 3,
+      "seams": [
+        0.302,
+        0.523,
+        0.743
+      ]
+    },
+    "18": {
+      "rgb": "397664",
+      "service": 3,
+      "seams": [
+        0.302,
+        0.523,
+        0.743
+      ]
+    },
+    "19": {
+      "rgb": "a53736",
+      "service": 3,
+      "seams": [
+        0.302,
+        0.523,
+        0.743
+      ]
+    },
+    "20": {
+      "rgb": "8ba2b4",
+      "service": 3,
+      "seams": [
+        0.302,
+        0.523,
+        0.743
+      ]
+    }
+  }
+}
