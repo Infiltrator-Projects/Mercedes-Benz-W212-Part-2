@@ -14,8 +14,8 @@ The S212 also accommodated two very different approaches to performance. The E 3
 
 ## Installation
 
-1. [Download 900001212.zip](https://github.com/Infiltrator-Projects/Mercedes-Benz-W212-Part-2/raw/refs/heads/main/production/900001212.zip).
-2. Extract the ZIP into `SovietRepublic/media_soviet/workshop_wip/`.
+1. [Download 900001212.tar.xz](https://github.com/Infiltrator-Projects/Mercedes-Benz-W212-Part-2/raw/refs/heads/main/production/900001212.tar.xz).
+2. Extract the archive into `SovietRepublic/media_soviet/workshop_wip/`.
 3. Check that the file is at `workshop_wip/900001212/workshopconfig.ini`.
 
 ## Vehicles
